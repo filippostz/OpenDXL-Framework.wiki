@@ -1,6 +1,6 @@
 # McAfee DXL - VirusTotal
 
-![Alt text](https://cloud.githubusercontent.com/assets/24607076/23210203/717526cc-f8f4-11e6-97a5-c9038615db44.png "Structure")
+![Alt text](https://cloud.githubusercontent.com/assets/24607076/24403798/665814c0-13b6-11e7-8e41-57137cd27ffd.png "Structure")
 
 ## Intro
 [VirusTotal](https://www.virustotal.com) aggregates many antivirus products and online scan engines to check for possibles files and URLs threats.
