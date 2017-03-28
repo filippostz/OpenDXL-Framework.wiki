@@ -11,7 +11,7 @@ It can perform multiple actions whenever an abusive IP address is detected like 
 ## Prerequisites
 
 * Debian-Ubuntu GNU/Linux machine
-* OpenDXL Framework [link](https://github.com/filippostz/OpenDXL-Framework)
+* OpenDXL Framework [link](https://github.com/opendxl-community/OpenDXL-Framework)
 
 ## Setup
 
