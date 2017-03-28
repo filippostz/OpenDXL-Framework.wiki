@@ -6,7 +6,7 @@
 Fail2Ban operates by monitoring log files and running actions (scripts) based on them. It can ban any host IP address that makes more than a sort of number of login attempts.
 It can perform multiple actions whenever an abusive IP address is detected like for example email notifications, run a script or any other user-defined action.
 
-![Alt text](https://cloud.githubusercontent.com/assets/24607076/23210203/717526cc-f8f4-11e6-97a5-c9038615db44.png "Structure")
+![Alt text](https://cloud.githubusercontent.com/assets/24607076/24403687/f156afc4-13b5-11e7-90bd-289a0352559d.png "Structure")
 
 ## Prerequisites
 
