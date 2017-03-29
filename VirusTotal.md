@@ -12,7 +12,7 @@ To get an API key to use with the VirusTotal Add-on, you’ll need to set up a f
 ```
 VIRUS_TOTAL_API_KEY = ''
 ```
-OpenDXL Framework [link](https://github.com/filippostz/OpenDXL-Framework)
+OpenDXL Framework [link](https://github.com/opendxl-community/OpenDXL-Framework)
   
 ## Instructions
  
